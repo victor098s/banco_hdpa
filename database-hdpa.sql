@@ -113,14 +113,8 @@ insert into alternativas(enunciado, validacao, comentario) values
 INSERT INTO questoes
 (topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font)
 VALUES
-(
-    1,
-    'Esse texto tem importância singular como patrimônio linguístico para a preservação da cultura nacional devido',
-    1,
-    2,
-    2021,
-    1,
-    'A volta do marido pródigo (Médio)
+(1,'Esse texto tem importância singular como patrimônio linguístico para a preservação da cultura nacional devido',1,2,2021,1,
+'A volta do marido pródigo (Médio)
 
 — Bom dia, seu Marrinha! Como passou de ontem?
 — Bem. Já sabe, não é? Só ganha meio dia. [...]
@@ -150,8 +144,7 @@ Seu Marra já concordou:
 — Está bem, seu Laio, por hoje, como foi por doença, eu aponto o dia todo. Que é a última vez!... E agora, deixa de conversa fiada e vai pegando a ferramental',
     'https://app.estuda.com/questoes/?id=6085416'
 ),
-(
-    1,
+(1,
     'Esse texto tem importância singular como patrimônio linguístico para a preservação da cultura nacional devido',
     2,
     2,
@@ -240,7 +233,6 @@ capangas pulavam de cada beirada, e eram só pernas e braços.
 ---------------------------------------------------
 ---------------------------------------------------
 
-
 -- FUVEST 2024
 
 insert into alternativas(enunciado, validacao, comentario) values
@@ -316,9 +308,10 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) aceita pela protagonista, mas sua trajetória lhe ensina que o corpo feminino é, no fim das contas, perdição.', 'N', ''),
 ('b) abandonada pela personagem principal, uma vez que seu marido não se encanta com seus novos ardis.', 'N', ''),
 ('c) frustrada, pois Rami, ao conhecer suas rivais, percebe que não possui todos os atributos desejáveis.', 'N', ''),
-('d) confrontada com a experiência pessoal de Rami e de suas rivais, transformando-as de modo significativo.', 'S', 'd é correta porque as experiências vividas pelas personagens modificam profundamente suas visões sobre o corpo, o casamento e a condição feminina.'),
-('e) invalidada, pois a protagonista descobre que o amor independe completamente das relações de poder.', 'N', '');
+('d) confrontada com a experiência pessoal de Rami e de suas rivais, transformando-as de modo significativo.', 'S', 'd é correta porque as experiências vividas pelas personagens modificam profundamente suas visões sobre o corpo, o casamento e a condição feminina.');
 
+
+ 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
 (1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 21, 1, 2022, 2, 
 '
@@ -327,8 +320,7 @@ Tudo na vida é mortal, tudo se apaga. Se a tua chama se apaga é em ti que est�
 'https://app.estuda.com/questoes/?id=000000'),
 (1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 22, 1, 2022, 2, '','https://app.estuda.com/questoes/?id=000000'),
 (1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 23, 1, 2022, 2, '','https://app.estuda.com/questoes/?id=000000'),
-(1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 24, 1, 2022, 2, '','https://app.estuda.com/questoes/?id=000000'),
-(1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 25, 1, 2022, 2, '','https://app.estuda.com/questoes/?id=000000');
+(1, 'Tendo em vista as várias peripécias vividas por Rami, essa lição é', 24, 1, 2022, 2, '','https://app.estuda.com/questoes/?id=000000');
 
 ---------------------------------------------------
 -- LITERATURA CONTEMPORÂNEA
@@ -344,7 +336,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('e) imprevisível do tempo.', 'N', '');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
-(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 26, 4, 2026, 2, 
+(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 25, 4, 2026, 2, 
 '
 Não creias, Lídia, que nenhum estio1
 Por nós perdido possa regressar
@@ -368,10 +360,10 @@ Jamais se detém Kronos3 cujo passo
 
 ',
 'https://app.estuda.com/questoes/?id=15207874'),
+(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 26, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874'),
 (2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 27, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874'),
 (2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 28, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874'),
-(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 29, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874'),
-(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 30, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874');
+(2, 'Logo na estrofe inicial do poema, o eu lírico ressalta o caráter', 29, 4, 2026, 2, '','https://app.estuda.com/questoes/?id=15207874');
 
 ---------------------------------------------------
 
@@ -385,7 +377,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('e) um mosaico composto por relações econômicas, políticas e culturais instáveis.', 'S', 'e é correta porque Mia Couto destaca a diversidade cultural, política e histórica do continente africano.');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
-(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 31, 3, 2025, 3, 
+(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 30, 3, 2025, 3, 
 '
  “Aconteceu num debate, num país europeu. Da assistência alguém me lançou a seguinte pergunta:
     - Para si, o que é ser africano?
@@ -397,10 +389,10 @@ Recordo o episódio porque me parece que ele toca uma questão central: quando s
 
 ',
 'https://app.estuda.com/questoes/?id=14290264'),
+(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 31, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264'),
 (2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 32, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264'),
 (2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 33, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264'),
-(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 34, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264'),
-(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 35, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264');
+(2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 34, 3, 2025, 3, '','https://app.estuda.com/questoes/?id=14290264');
 
 ---------------------------------------------------
 
@@ -410,19 +402,18 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) polifônico, pois, ao considerar todos os pontos de vista das personagens, relativiza a visão de mundo e respeita a privacidade delas.', 'N', ''),
 ('b) observador, pois dissimula sua avaliação política da realidade ao se mostrar empático ao mundo das personagens.', 'N', ''),
 ('c) protagonista, pois, ao fazer parte da própria narrativa, assemelha-se às demais personagens e não pode duvidar dos protocolos necessários para contar a história de Portugal.', 'N', ''),
-('d) onisciente, pois simula ser tolerante com a pluralidade de vozes narrativas, mas é a singularidade de seu modo de narrar que produz a coesão e a autonomia da narração.', 'S', 'd é correta porque o narrador possui conhecimento abrangente sobre personagens e acontecimentos, além de interferir constantemente no texto com reflexões metanarrativas. Saramago constrói um narrador muito presente, irônico e reflexivo, característica marcante de sua escrita contemporânea.'),
-('e) neutro, pois limita-se a registrar os fatos sem interferir na narrativa.', 'N', '');
+('d) onisciente, pois simula ser tolerante com a pluralidade de vozes narrativas, mas é a singularidade de seu modo de narrar que produz a coesão e a autonomia da narração.', 'S', 'd é correta porque o narrador possui conhecimento abrangente sobre personagens e acontecimentos, além de interferir constantemente no texto com reflexões metanarrativas. Saramago constrói um narrador muito presente, irônico e reflexivo, característica marcante de sua escrita contemporânea.');
+
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
-(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 36, 1, 2020, 3,
+(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 35, 1, 2020, 3,
 '
 Ao descrever a rotina do protagonista Raimundo Silva, o narrador da História do Cerco de Lisboa afirma que só restaram fragmentos dos sonhos noturnos, “imagens insensatas aonde a luz não chega, indevassáveis até para os narradores, que as pessoas mal informadas acreditam terem todos os direitos e disporem de todas as chaves.”
 ',
 'https://app.estuda.com/questoes/?id=1442502'),
+(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 36, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502'),
 (2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 37, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502'),
-(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 38, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502'),
-(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 39, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502'),
-(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 40, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502');
+(2, 'Com base nesse excerto e relacionando-o ao conjunto do romance, é correto afirmar que o narrador é', 38, 1, 2020, 3, '','https://app.estuda.com/questoes/?id=1442502');
 
 ---------------------------------------------------
 
@@ -436,20 +427,17 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('e) resistência a impressões surgidas ao acaso no processo de escrita.', 'N', '');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
-(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 41, 2, 2025, 2, 
+(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 39, 2, 2025, 2, 
 '
 
    Quando não estou escrevendo, eu simplesmente não sei como se escreve. E se não soasse infantil e falsa a pergunta das mais sinceras, eu escolheria um amigo escritor e lhe perguntaria: como é que se escreve? Por que, realmente, como é que se escreve? que é que se diz? e como dizer? e como é que se começa? e que é que se faz com o papel em branco nos defrontando tranquilo? Sei que a resposta, por mais que intrigue, é a única: escrevendo. Sou a pessoa que mais se surpreende ao escrever. Porque, fora das horas em que escrevo, não sei absolutamente escrever. Será que escrever não é um ofício? Não há aprendizagem, então? O que é? Só me considerarei escritora no dia em que eu disser: sei como se escreve.
 
 ',
 'https://app.estuda.com/questoes/?id=15388195'),
+(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 40, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195'),
+(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 41, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195'),
 (2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 42, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195'),
-(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 43, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195'),
-(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 44, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195'),
-(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 45, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195');
-
-
-
+(2, 'Nessa crônica, os questionamentos da autora evidenciam uma', 43, 2, 2025, 2, '','https://app.estuda.com/questoes/?id=15388195');
 
 --VICTOR----
 --Barroco---------------------------------------------------------------------------------------------------------------------
@@ -475,7 +463,7 @@ As demais alternativas não correspondem ao objetivo principal do soneto.'),
 --*1 Unsep 2023-1 FACIL --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 46, 4, 2023, 1,
+(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 44, 4, 2023, 1,
 '
 Leia o soneto “Descreve o que era naquele tempo a cidade da Bahia”, do poeta Gregório de Matos (1636-1696), para responder à questão.
  
@@ -499,9 +487,10 @@ E eis aqui a cidade da Bahia.
 
 ',
 'https://app.estuda.com/questoes/?id=8490840'),
-(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 47, 4, 2023, 1,'','https://app.estuda.com/questoes/?id=8490840'),
-(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 48, 4, 2023, 1,'', 'https://app.estuda.com/questoes/?id=8490840'),
-(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 49, 4, 2023, 1,'', 'https://app.estuda.com/questoes/?id=8490840');
+(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 45, 4, 2023, 1,'','https://app.estuda.com/questoes/?id=8490840'),
+(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 46, 4, 2023, 1,'', 'https://app.estuda.com/questoes/?id=8490840'),
+(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 47, 4, 2023, 1,'', 'https://app.estuda.com/questoes/?id=8490840'),
+(3, 'O soneto de Gregório de Matos constitui um exemplo da sua poesia de teor', 48, 4, 2023, 1,'', 'https://app.estuda.com/questoes/?id=8490840');
 
 
 -- *2 PUC Campinas 2022 -- 
@@ -524,7 +513,7 @@ A questão exige interpretação filosófica e religiosa típica dos sermões ba
 --*2 PUC Campinas 2022 Médio  --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 50, 5, 2022, 2,
+(3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 49, 5, 2022, 2,
 
 '
 Considere este excerto de um sermão do Padre Antônio Vieira, datado de 1640:
@@ -533,6 +522,7 @@ Considere este excerto de um sermão do Padre Antônio Vieira, datado de 1640:
 '
 ,
 'https://app.estuda.com/questoes/?id=7223970'),
+(3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 50, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7223970'),
 (3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 51, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7223970'),
 (3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 52, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7223970'),
 (3, 'Nesse excerto religioso, de cunho barroco, Padre Vieira vale-se da condição do homem e da sua criação pelo barro para pregar aos fiéis sobre', 53, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7223970');
@@ -566,7 +556,8 @@ Não há trabalho nem gênero de vida no mundo mais parecido à cruz e à paixã
 'https://app.estuda.com/questoes/?id=100690'),
 (3, 'A partir da leitura do texto acima, escrito pelo padre jesuíta Antônio Vieira em 1633, pode-se afirmar, corretamente, que, nas terras portuguesas da América', 55, 3, 2014, 3,'', 'https://app.estuda.com/questoes/?id=100690'),
 (3, 'A partir da leitura do texto acima, escrito pelo padre jesuíta Antônio Vieira em 1633, pode-se afirmar, corretamente, que, nas terras portuguesas da América', 56, 3, 2014, 3,'', 'https://app.estuda.com/questoes/?id=100690'),
-(3, 'A partir da leitura do texto acima, escrito pelo padre jesuíta Antônio Vieira em 1633, pode-se afirmar, corretamente, que, nas terras portuguesas da América', 57, 3, 2014, 3,'', 'https://app.estuda.com/questoes/?id=100690');
+(3, 'A partir da leitura do texto acima, escrito pelo padre jesuíta Antônio Vieira em 1633, pode-se afirmar, corretamente, que, nas terras portuguesas da América', 57, 3, 2014, 3,'', 'https://app.estuda.com/questoes/?id=100690'),
+(3, 'A partir da leitura do texto acima, escrito pelo padre jesuíta Antônio Vieira em 1633, pode-se afirmar, corretamente, que, nas terras portuguesas da América', 58, 3, 2014, 3,'', 'https://app.estuda.com/questoes/?id=100690');
 
 -- *4 ENEM 2014-- 
 
@@ -589,7 +580,7 @@ O ENEM buscou avaliar a relação entre linguagem barroca e crítica social.'),
 --*4 ENEM 2014 Médio  --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 58, 2, 2014, 2,
+(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 59, 2, 2014, 2,
 
 '
 Quando Deus redimiu da tirania
@@ -613,9 +604,10 @@ O Faraó do povo brasileiro.
 ',
 
 'https://app.estuda.com/questoes/?id=80786'),
-(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 59, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=80786'),
-(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 60, 2, 2014, 2,'','https://app.estuda.com/questoes/?id=80786'),
-(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 61, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=80786');
+(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 60, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=80786'),
+(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 61, 2, 2014, 2,'','https://app.estuda.com/questoes/?id=80786'),
+(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 62, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=80786'),
+(3, 'Com uma elaboração de linguagem e uma visão de mundo que apresentam princípios barrocos, o soneto de Gregório de Matos apresenta temática expressa por', 63, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=80786');
 
 -- *5 UNICAMP 2011-- 
 
@@ -635,16 +627,16 @@ A questão mistura história da arte e contexto histórico-religioso, algo muito
 --*5 UNICAMP 2011 Médio  --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 62, 1, 2011, 2, 
+(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 64, 1, 2011, 2, 
 
 '
 A arte colonial mineira seguia as proposições do Concílio de Trento (1545-1553), dando visibilidade ao catolicismo reformado. O artífice deveria representar passagens sacras. Não era, portanto, plenamente livre na definição dos traços e temas das obras. Sua função era criar, segundo os padrões da Igreja, as peças encomendadas pelas confrarias, grandes mecenas das artes em Minas Gerais. 
 '
 
 ,'https://app.estuda.com/questoes/?id=43434'),
-(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 63, 1, 2011, 2,'','https://app.estuda.com/questoes/?id=43434'),
-(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 64, 1, 2011, 2,'', 'https://app.estuda.com/questoes/?id=43434'),
-(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 65, 1, 2011, 2, '','https://app.estuda.com/questoes/?id=43434');
+(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 65, 1, 2011, 2,'','https://app.estuda.com/questoes/?id=43434'),
+(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 66, 1, 2011, 2,'', 'https://app.estuda.com/questoes/?id=43434'),
+(3, 'Considerando as informações do enunciado, a arte colonial mineira pode ser definida como', 67, 1, 2011, 2, '','https://app.estuda.com/questoes/?id=43434');
 
 --===============================================================================================================================================================--
 
@@ -674,7 +666,7 @@ As outras opções misturam autores e escolas literárias incompatíveis com as 
 --*6 PUC Campinas 2017 Médio  --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(4, 'São versos nos quais o poeta', 66, 5, 2017, 2,
+(4, 'São versos nos quais o poeta', 68, 5, 2017, 2,
 
 '
 Os enciclopedistas constituíram uma pequena elite de letrados e de técnicos, ligados à vida material como elementos de ponta do progresso econômico e também estreitamente vinculados ao aparato estatal, o qual se esforçaram por tornar melhor e mais racional. (...) Por toda a parte na Europa das Luzes, encontramos esta pretensão e esta vontade [dos filósofos] de pôr-se à testa e na direção da sociedade.
@@ -682,9 +674,10 @@ Os enciclopedistas constituíram uma pequena elite de letrados e de técnicos, l
 ',
 
 'https://app.estuda.com/questoes/?id=155870'),
-(4, 'São versos nos quais o poeta', 67, 5, 2017, 2,'', 'https://app.estuda.com/questoes/?id=155870'),
-(4, 'São versos nos quais o poeta', 68, 5, 2017, 2,'', 'https://app.estuda.com/questoes/?id=155870'),
-(4, 'São versos nos quais o poeta', 69, 5, 2017, 2,'','https://app.estuda.com/questoes/?id=155870');
+(4, 'São versos nos quais o poeta', 69, 5, 2017, 2,'', 'https://app.estuda.com/questoes/?id=155870'),
+(4, 'São versos nos quais o poeta', 70, 5, 2017, 2,'', 'https://app.estuda.com/questoes/?id=155870'),
+(4, 'São versos nos quais o poeta', 71, 5, 2017, 2,'','https://app.estuda.com/questoes/?id=155870'),
+(4, 'São versos nos quais o poeta', 72, 5, 2017, 2,'','https://app.estuda.com/questoes/?id=155870');
 
 
 -- *7 UNSEP 2016/2 facil -- 
@@ -706,23 +699,22 @@ A questão cobra reconhecimento das características teóricas do movimento lite
 -- *7 UNSEP 2016/2 facil -- 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 70, 4, 2016, 1, 
+(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 73, 4, 2016, 1, 
 
 '
 Os autores deste movimento pregavam a simplicidade, quer nos temas de suas composições, quer como sistema de vida: aplaudindo os que, na Antiguidade e na Renascença, fugiam ao burburinho citadino para se isolar nas vilas, pregavam a “áurea mediocridade”, a dourada mediania existencial, transcorrida sem sobressaltos, sem paixões ou desejos. Regressar à Natureza, fundir-se nela, contemplar-lhe a quietude permanente, buscar as verdades que lhe são imanentes – em suma, perseguir a naturalidade como filosofia de vida.
 '
 
 ,'https://app.estuda.com/questoes/?id=138825'),
-(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 71, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825'),
-(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 72, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825'),
-(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 73, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825');
+(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 74, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825'),
+(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 75, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825'),
+(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 76, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825'),
+(4, 'O comentário do crítico Massaud Moisés refere-se ao seguinte movimento literário:', 77, 4, 2016, 1,'', 'https://app.estuda.com/questoes/?id=138825');
 
 -- *8 FUVEST 2025/2 dificil -- 
 
 insert into alternativas(enunciado, validacao, comentario) values 
-('a) No poema de Cecília Meireles, a referência tem por objetivo destacar o animal mítico, enquanto na lira de Gonzaga o substantivo se refere a um animal real.', 'N', 'a é correta porque o Arcadismo defendia exatamente esse retorno à natureza e à simplicidade da vida campestre.
-O movimento foi influenciado pelo Iluminismo e pelos modelos clássicos greco-romanos.
-A questão cobra reconhecimento das características teóricas do movimento literário.'),
+('a) No poema de Cecília Meireles, a referência tem por objetivo destacar o animal mítico, enquanto na lira de Gonzaga o substantivo se refere a um animal real.', 'N', ''),
 
 ('b) No poema de Gonzaga, a referência ao animal mitológico serve para aludir às características heroicas de Glauceste, enquanto, no poema de Cecília Meireles, Pégaso alude à criação poética.', 'N', ''),
 
@@ -739,7 +731,7 @@ O candidato precisava compreender tanto o contexto do Arcadismo quanto a releitu
 -- *8 FUVEST 2025/2 dificil -- 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 74, 3, 2025, 3,
+(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 78, 3, 2025, 3,
 
 '
 Leia os trechos das obras Marília de Dirceu e Romanceiro da Inconfidência:
@@ -766,9 +758,10 @@ Com menos me contento."
 ',
 
 'https://app.estuda.com/questoes/?id=14290256'),
-(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 75, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256'),
-(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 76, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256'),
-(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 77, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256');
+(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 79, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256'),
+(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 80, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256'),
+(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 81, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256'),
+(4, 'Considerando o substantivo Pégaso, presente nos dois excertos, é correto afirmar:', 82, 3, 2025, 3,'', 'https://app.estuda.com/questoes/?id=14290256');
 
 -- *9 ENEM 2016 medio -- 
 
@@ -779,9 +772,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 
 ('c) dúvida existencial em face do espaço desconhecido.', 'N', ''),
 
-('d) intenção de recriar o passado por meio da paisagem.', 'N', 'd é correta porque interpreta adequadamente o valor simbólico do cavalo mitológico nos dois textos.
-A Fuvest exige leitura comparativa e conhecimento de intertextualidade.
-O candidato precisava compreender tanto o contexto do Arcadismo quanto a releitura moderna feita por Cecília Meireles.'),
+('d) intenção de recriar o passado por meio da paisagem.', 'N', ''),
 
 ('e) empatia entre os sofrimentos do eu e a agonia da terra.', 'S', 'e é correta porque o poema estabelece uma relação entre estado emocional e ambiente natural.
 Embora o Arcadismo costume valorizar equilíbrio e serenidade, Cláudio Manuel da Costa apresenta aqui um tom mais melancólico, aproximando a paisagem do sofrimento humano.
@@ -791,7 +782,7 @@ O ENEM explorou a interpretação subjetiva da relação homem-natureza.');
 -- *9 ENEM 2016 medio -- 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values
-(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 78, 2, 2016, 2,
+(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 83, 2, 2016, 2,
 '
 Soneto VII
  Onde estou? Este sítio desconheço:
@@ -813,10 +804,10 @@ Meus males, com que tudo degenera!
 
 ',
 'https://app.estuda.com/questoes/?id=125336'),
-(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 79, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336'),
-(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 80, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336'),
-(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 81, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336');
-
+(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 84, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336'),
+(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 85, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336'),
+(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 86, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336'),
+(4, 'No soneto de Cláudio Manuel da Costa, a contemplação da paisagem permite ao eu lírico uma reflexão em que  transparece uma', 87, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125336');
 
 ----ISABELLA----
 
@@ -885,7 +876,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 --UNESP Conhecimentos Gerais 2025/1 --
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 82, 4, 2025, 1,
+(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 88, 4, 2025, 1,
 '
 Para responder à questão, leia um trecho do artigo “Quantos jovens sabem que o adjetivo ‘surreal’ deriva de um movimento centenário?”, do escritor e jornalista Sérgio Augusto, publicado em 25.02.2024.
     Quantos de nossos jovens saberão que o adjetivo “surreal”, por eles usado a torto e a direito para qualificar qual quer coisa que lhes pareça absurda, deriva de um dos movimentos de vanguarda mais controversos e influentes do século passado? Tão do século passado, que está fazendo 100 anos. O surrealismo, fruto de uma época quase tão conturbada quanto a nossa e também assolada por uma pandemia (a gripe espanhola), nasceu oficialmente em 1924, impulsionado pelo manifesto de André Breton.
@@ -895,15 +886,15 @@ Para responder à questão, leia um trecho do artigo “Quantos jovens sabem que
 
 ',
 'https://app.estuda.com/questoes/?id=14468816'),
-(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 83, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
-(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 84, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
-(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 85, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
-(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 86, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816');
+(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 89, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
+(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 90, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
+(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 91, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816'),
+(5, 'Está empregado em sentido figurado o seguinte verbo sublinhado no artigo:', 92, 4, 2025, 1,'', 'https://app.estuda.com/questoes/?id=14468816');
 
 
 --PUC-Campinas Direito 2018 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 87, 5, 2018, 2,
+(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 93, 5, 2018, 2,
 '
 Passadas tantas décadas, estamos de novo preocupados com a modernidade de 22. Os fragmentos futuristas de Miramar e a rapsódia de Macunaíma 
 são apontados sempre como altos modelos de vanguarda literária. Mas e o que veio depois? Nas melhores obras de autores como Guimarães Rosa, 
@@ -913,15 +904,15 @@ sentido ora especular, ora resistente dessa literatura moderna sem modernismo é
 ', 
 
 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 88, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 89, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 90, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 91, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769');
+(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 94, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 95, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 96, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'Dentre as vanguardas artísticas europeias que emergiram no entreguerras, destaca-se o ', 97, 5, 2018, 2,'', 'https://app.estuda.com/questoes/?id=155769');
 
 
 --PUC-Campinas Direito 2015 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 92, 5, 2015, 2,
+(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 98, 5, 2015, 2,
 '
 O termo vanguarda designava originalmente a posição dos guerreiros que iam à frente, nas batalhas. Mais tarde, já no campo da arte, passou a identificar a posição de criadores que, preocupados com uma completa inovação estética,
 buscavam adiantar-se ao seu tempo e propunham, quando não impunham, novos paradigmas para a linguagem artística. No Brasil do século XX há que se destacar o papel de vanguarda cultural e artística do movimento modernista de 22, por
@@ -929,15 +920,15 @@ sua vez inspirado por vanguardas europeias, e a radical atuação vanguardista d
 ', 
 
 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 93, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 94, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 95, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
-(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 96, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769');
+(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 99, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 100, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 101, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769'),
+(5, 'A denominação vanguarda, tal como definida no texto, aplica-se a movimentos artísticos tão distintos quanto separados no tempo histórico. É o que se pode comprovar examinando as obras representativas', 102, 5, 2015, 2,'', 'https://app.estuda.com/questoes/?id=155769');
 
 
 --UNESP Conhecimentos Gerais 2025/1 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 97, 4 , 2025, 2, 
+(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 103, 4 , 2025, 2, 
 'Para responder à questão, leia um trecho do Manifesto da Poesia Pau-Brasil, de Oswald de Andrade, publicado há exatos 100 anos, em 1924.
      A poesia existe nos fatos. Os casebres de açafrão e de ocre nos verdes da Favela, sob o azul cabralino, são fatos estéticos.
     O Carnaval no Rio é o acontecimento religioso da raça. Pau-Brasil. Wagner submerge ante os cordões de Botafogo. Bárbaro e nosso. A formação étnica rica. Riqueza vegetal. O minério. A cozinha. O vatapá, o ouro e a dança. [...]
@@ -948,15 +939,15 @@ insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, releva
 ',
 
 'https://app.estuda.com/questoes/?id=14468800'),
-(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 98, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
-(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 99, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
-(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 100, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
-(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 101, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800');
+(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 104, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
+(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 105, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
+(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 106, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800'),
+(6, 'Emprega-se vírgula para assinalar a supressão de um verbo no seguinte trecho:', 107, 4 , 2025, 2,'', 'https://app.estuda.com/questoes/?id=14468800');
 
 
 --PUC-Campinas Demais Cursos 2022 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 102, 5, 2022, 2,
+(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 108, 5, 2022, 2,
 'Para responder a questão, baseie-se no texto abaixo.
     Os anos seguintes à proclamação da Independência, em 7 de setembro de 1822, foram marcados por agitações políticas e intensas negociações sobre a criação da nação brasileira e a definição de um perfil de Estado nacional. Era preciso investir na formação de uma elite intelectual capaz de gerir a pátria recém-emancipada, instituindo-lhe uma identidade própria, em oposição à portuguesa. Mais do que novas leis, o país precisava de uma consciência jurídica, que deveria emanar de cursos estabelecidos em território nacional. Foram esses, entre outros, os argumentos que deram o tom das discussões políticas que culminaram nas duas primeiras faculdades de direito do Brasil, em agosto de 1827, em São Paulo e Recife. “A criação de escolas de direito nas regiões Sul e Norte, como se dizia à época, pretendia integrar as diferentes regiões do país, fortalecendo a unidade territorial”, explica a advogada e historiadora Ana Paula Araújo de Holanda, da Universidade de Fortaleza, Ceará.
      A proposta de criação de um curso de direito foi apresentada em 1823. Tratava-se de um pedido de brasileiros matriculados na Universidade de Coimbra, em Portugal, onde a maioria dos que pretendiam seguir nas profissões jurídicas estudava. O projeto, apresentado pelo advogado Fernandes Pinheiro, foi encaminhado para debate na Assembleia, e logo iniciaram-se as divergências sobre a localização dos cursos. Os debates transcorreram de forma apaixonada. “Os parlamentares advogavam em favor de suas províncias de origem, já que desses cursos sairia a elite política do país”, comenta a advogada e historiadora Bistra Stefanova Apostolova, da Faculdade de Direito da Universidade de Brasília. O projeto aprovado na Assembleia Geral, no entanto, não rompeu totalmente com a tradição jurídica portuguesa. Houve desencontros entre as intenções dos parlamentares e a prática, segundo Bistra. Adotaram-se provisoriamente os Estatutos da Universidade de Coimbra.
@@ -964,15 +955,15 @@ insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, releva
 
 ', 
 'https://app.estuda.com/questoes/?id=7216392 '),
-(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 103, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
-(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 104, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
-(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 105, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
-(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 106, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 ');
+(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 109, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
+(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 110, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
+(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 111, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 '),
+(6, 'O autor recorreu à elipse – omissão de uma palavra que se subentende – no seguinte trecho:', 112, 5, 2022, 2,'', 'https://app.estuda.com/questoes/?id=7216392 ');
 
 
 --ENEM 2° Dia (Amarela) 2013 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 107, 2, 2013, 2,
+(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 113, 2, 2013, 2,
 'Gripado, penso entre espirros em como a palavra gripe nos chegou após uma série de contágios entre línguas. Partiu da Itália 
 em 1743 a epidemia de gripe que disseminou pela Europa, além do vírus propriamente dito, dois vocábulos virais: o italiano influenza e o 
 francês grippe. O primeiro era um termo derivado do latim medieval influentia, que significava “influência dos astros sobre os homens”. 
@@ -980,15 +971,15 @@ O segundo era apenas a forma nominal do verbo gripper, isto é, “agarrar”. S
 se apossa do organismo infectado.
 
 ', 'https://app.estuda.com/questoes/?id=75983'),
-(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 108, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
-(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 109, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
-(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 110, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
-(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 111, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983');
+(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 114, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
+(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 115, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
+(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 116, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983'),
+(6, 'O fragmento do texto em que há coesão por elipse do sujeito é:', 117, 2, 2013, 2,'', 'https://app.estuda.com/questoes/?id=75983');
 
 
 --FUVEST (USP) 2013 --
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 112, 3, 2013, 3,
+(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 118, 3, 2013, 3,
 'A essência da teoria democrática é a supressão de qualquer imposição de classe, fundada no postulado ou na crença de que os
 conflitos e problemas humanos — econômicos, políticos, ou sociais — são solucionáveis pela educação, isto é, pela cooperação 
 voluntária, mobilizada pela opinião pública esclarecida. Está claro que essa opinião pública terá de ser formada à luz dos melhores 
@@ -997,55 +988,10 @@ fazer a mais ampla, a mais vigorosa, a mais livre, e a difusão desses conhecime
 os tornem acessíveis a todos.
 
 ', 'https://app.estuda.com/questoes/?id=44255'),
-(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 113, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
-(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 114, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
-(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 115, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
-(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 116, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255');
-
-
-
-
---ENEM 1ª Aplicação - 2° Dia 2016 --
-
-insert into alternativas(enunciado, validacao, comentario) values 
-('a) ressaltar a importância da intertextualidade.', 'N', ''),
-('b) propor leituras diferentes das previsíveis.', 'N', ''),
-('c) apresentar o ponto de vista da autora.', 'N', ''),
-('d) discorrer sobre o ato de leitura.', 'S', 'd é correta porque o foco do texto é o próprio ato de ler.
-A autora analisa a leitura como processo de interpretação e construção de significado, característica típica da função metalinguística da linguagem.
-As outras alternativas aparecem no texto, mas não explicam diretamente a presença da metalinguagem.'),
-('e) focar a participação do leitor.', 'N', '');
-
-insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 117, 2, 2016, 1,'
-Ler não é decifrar, como num jogo de adivinhações, o sentido de um texto. É, a partir do texto, ser capaz de atribuir-lhe significado, conseguir relacioná-lo a todos os outros textos significativos para cada um, reconhecer nele o tipo de leitura que o seu autor pretendia e, dono da própria vontade, entregar-se a essa leitura, ou rebelar-se contra ela, propondo uma outra não prevista.
-', 
-'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 118, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 119, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 120, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 121, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327');
-
---ENEM 2014 --
-
-insert into alternativas(enunciado, validacao, comentario) values 
-('a) estratégia para manutenção do senso comum.', 'N', ''),
-('b) prioridade em sanar a incompreensão.', 'N',''),
-('c) necessidade de publicidade das informações.', 'N',''),
-('d) forma de construção colaborativa de conhecimento.', 'S', 'd é correta porque o texto destaca a participação coletiva na construção do hipertexto.
-A ideia principal é que o conhecimento deixa de ser individual e passa a ser produzido colaborativamente em redes interligadas.
-O ENEM cobra aqui interpretação de texto associada à cultura digital e às tecnologias da informação.'),
-('e) urgência em se estabelecer o diálogo entre pessoas.', 'N', '');
-
-insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(7, 'Constata-se que, nessa relação, há uma', 122, 2, 2014, 2,'
-    O papel do hipertexto é exatamente o de reunir, não apenas os textos, mas também as redes de associações, anotações e comentários às quais eles são vinculados pelas pessoas. Ao mesmo tempo, a construção do senso comum encontra-se exposta e como que materializada: a elaboração coletiva de um hipertexto.
-    Trabalhar, viver, conversar fraternalmente com outros seres, cruzar um pouco por sua história, isto significa, entre outras coisas, construir uma bagagem de referências e associações comuns, uma rede hipertextual unificada, um texto compartilhado, capaz de diminuir os riscos de incompreensão.
-', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 123, 2, 2014, 2, '','https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 124, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 125, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 126, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875');
+(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 119, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
+(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 120, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
+(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 121, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255'),
+(6, 'Dos seguintes comentários linguísticos sobre diferentes trechos do texto, o único correto é:', 122, 3, 2013, 3,'', 'https://app.estuda.com/questoes/?id=44255');
 
 
 --Thiago--
@@ -1057,20 +1003,18 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) ressaltar a importância da intertextualidade.', 'N', ''),
 ('b) propor leituras diferentes das previsíveis.', 'N', ''),
 ('c) apresentar o ponto de vista da autora.', 'N', ''),
-('d) discorrer sobre o ato de leitura.', 'S', 'd é correta porque o foco do texto é o próprio ato de ler.
-A autora analisa a leitura como processo de interpretação e construção de significado, característica típica da função metalinguística da linguagem.
-As outras alternativas aparecem no texto, mas não explicam diretamente a presença da metalinguagem.'),
+('d) discorrer sobre o ato de leitura.', 'S', 'd é correta porque o foco do texto é o próprio ato de ler.A autora analisa a leitura como processo de interpretação e construção de significado, característica típica da função metalinguística da linguagem.As outras alternativas aparecem no texto, mas não explicam diretamente a presença da metalinguagem.'),
 ('e) focar a participação do leitor.', 'N', '');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 117, 2, 2016, 1,'
+(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 123, 2, 2016, 1,'
 Ler não é decifrar, como num jogo de adivinhações, o sentido de um texto. É, a partir do texto, ser capaz de atribuir-lhe significado, conseguir relacioná-lo a todos os outros textos significativos para cada um, reconhecer nele o tipo de leitura que o seu autor pretendia e, dono da própria vontade, entregar-se a essa leitura, ou rebelar-se contra ela, propondo uma outra não prevista.
 ', 
 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 118, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 119, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 120, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
-(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 121, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327');
+(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 124, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
+(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 125, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
+(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 126, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327'),
+(7, 'Nesse texto, a autora apresenta reflexões sobre o processo de produção de sentidos, valendo-se da metalinguagem. Essa função da linguagem torna-se evidente pelo fato de o texto', 127, 2, 2016, 1,'', 'https://app.estuda.com/questoes/?id=125327');
 
 
 --ENEM 2014 --
@@ -1079,20 +1023,19 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) estratégia para manutenção do senso comum.', 'N', ''),
 ('b) prioridade em sanar a incompreensão.', 'N',''),
 ('c) necessidade de publicidade das informações.', 'N',''),
-('d) forma de construção colaborativa de conhecimento.', 'S', 'd é correta porque o texto destaca a participação coletiva na construção do hipertexto.
-A ideia principal é que o conhecimento deixa de ser individual e passa a ser produzido colaborativamente em redes interligadas.
-O ENEM cobra aqui interpretação de texto associada à cultura digital e às tecnologias da informação.'),
+('d) forma de construção colaborativa de conhecimento.', 'S', 'd é correta porque o texto destaca a participação coletiva na construção do hipertexto.A ideia principal é que o conhecimento deixa de ser individual e passa a ser produzido colaborativamente em redes interligadas.O ENEM cobra aqui interpretação de texto associada à cultura digital e às tecnologias da informação.'),
 ('e) urgência em se estabelecer o diálogo entre pessoas.', 'N', '');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(7, 'Constata-se que, nessa relação, há uma', 122, 2, 2014, 2,'
+(7, 'Constata-se que, nessa relação, há uma', 128, 2, 2014, 2,
+'
     O papel do hipertexto é exatamente o de reunir, não apenas os textos, mas também as redes de associações, anotações e comentários às quais eles são vinculados pelas pessoas. Ao mesmo tempo, a construção do senso comum encontra-se exposta e como que materializada: a elaboração coletiva de um hipertexto.
     Trabalhar, viver, conversar fraternalmente com outros seres, cruzar um pouco por sua história, isto significa, entre outras coisas, construir uma bagagem de referências e associações comuns, uma rede hipertextual unificada, um texto compartilhado, capaz de diminuir os riscos de incompreensão.
 ', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 123, 2, 2014, 2, '','https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 124, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 125, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
-(7, 'Constata-se que, nessa relação, há uma', 126, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875');
+(7, 'Constata-se que, nessa relação, há uma', 129, 2, 2014, 2, '','https://app.estuda.com/questoes/?id=6954875'),
+(7, 'Constata-se que, nessa relação, há uma', 130, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
+(7, 'Constata-se que, nessa relação, há uma', 131, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875'),
+(7, 'Constata-se que, nessa relação, há uma', 132, 2, 2014, 2,'', 'https://app.estuda.com/questoes/?id=6954875');
 
 --ENEM 1ª Aplicação - 2° Dia 2016 --
 
@@ -1107,16 +1050,13 @@ O ENEM explora aqui estratégias argumentativas em textos de crítica cultural.'
 ('e) aproximação entre a cultura brasileira e a argentina.', 'N', '');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 127, 2, 2016, 2,'
+(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 133, 2, 2016, 2,'
 A obra de Túlio Piva poderia ser objeto de estudo nos bancos escolares, ao lado de Noel, Ataulfo e Lupicínio. Se o criador optou por permanecer em sua querência — Santiago, e depois Porto Alegre, a obra alçou voos mais altos, com passagens na Rússia, Estados Unidos e Venezuela. Tem que ter mulata, seu samba maior, é coisa de craque. Um retrato feito de ritmo e poesia, uma ode ao gênero que amou desde sempre. E o paradoxo: misto de gaúcho e italiano, nascido na fronteira com a Argentina, falando de samba, morro e mulata, com categoria. E que categoria! Uma batida de violão que fez história. O tango transmudado em samba.
 ', 'https://app.estuda.com/questoes/?id=125380'),
-(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 128, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
-(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 129, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
-(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 130, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
-(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 131, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380');
-
-
-select * from alternativas
+(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 134, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
+(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 135, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
+(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 136, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380'),
+(7, 'O texto é um trecho da crítica musical sobre a obra de Túlio Piva. Para enfatizar a qualidade do artista, usou-se como recurso argumentativo o(a)', 137, 2, 2016, 2,'', 'https://app.estuda.com/questoes/?id=125380');
 
 --PUC-Campinas Medicina 2012--
 
@@ -1131,16 +1071,16 @@ O candidato precisava acompanhar cuidadosamente a progressão das ideias no par�
 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, 'Os termos sublinhados referem-se, respectivamente, a', 132,5, 2012, 3,'
+(8, 'Os termos sublinhados referem-se, respectivamente, a', 138,5, 2012, 3,'
 Gustave Courbet (1819-1877) e sua obra revelam uma relação intrincada entre aquilo que é subjetivo e aquilo que é coletivo; entre aquilo que é biografia individual e aquilo que é pintura propriamente dita. Não se trata de uma obra, à primeira vista, sedutora. Ao contrário, ela elimina o fascínio mais imediato — o fascínio das belas cores, por exemplo; o fascínio dos temas, torturados ou felizes. Contraditória com o modo de ser do artista — que era truculento, tagarela, escandaloso, barulhento —, essa obra é grave e silenciosa. Ela exige recolhimento, meditação, ela exige a frequentação persistente, ela exige o olhar prolongado. Os quadros de Courbet dão a impressão de conterem elementos destinados a afugentar o olhar superficial e mesmo, algumas vezes, a horrorizá-lo.
     Mas essa obra e seu autor, de modo cúmplice, promoveram o desgarramento dos vínculos que submetiam os artistas a valores que estavam constituídos fora deles. Até Courbet, os artistas dependiam de um universo ético que estavam encarregados de veicular — por exemplo, Jacques-Louis David (1748-1825) celebra a Revolução Francesa, ou celebra o Império napoleônico; Eugène Delacroix (1798-1863) tratará de temas que envolvem a liberdade política. O que nós assistimos com a arte de Courbet é ao seu afastamento desses critérios externos que possuem valores já constituídos, e ao estabelecimento, para o artista, de um lugar que é independente e que lhe é próprio: este lugar é o da marginalidade. Courbet circunscreve pela primeira vez o campo da marginalidade, e o define como um território de eleição, um território privilegiado em relação ao dos outros homens.
     O artista marginal é aquele que não deve mais nada nem ao mundo, nem a ninguém — a não ser a si próprio. Ao mesmo tempo independente e consciente da elevação de sua tarefa artística, é obrigado, para manter-se à altura de si mesmo, a estabelecer os seus próprios valores. Isto é, ele é obrigado a construir uma ética para si.
 “O que nós assistimos com a arte de Courbet é ao seu afastamento desses critérios externos que possuem valores já constituídos, e ao estabelecimento, para o artista, de um lugar que é independente e que lhe é próprio: este lugar é o da marginalidade. Courbet circunscreve pela primeira vez o campo da marginalidade, e o define como um território de eleição, um território privilegiado em relação ao dos outros homens.” (2o parágrafo)
 ', 'https://app.estuda.com/questoes/?id=15208009'),
-(8, 'Os termos sublinhados referem-se, respectivamente, a', 133,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
-(8, 'Os termos sublinhados referem-se, respectivamente, a', 134,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
-(8, 'Os termos sublinhados referem-se, respectivamente, a', 135,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
-(8, 'Os termos sublinhados referem-se, respectivamente, a', 136,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009');
+(8, 'Os termos sublinhados referem-se, respectivamente, a', 139,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
+(8, 'Os termos sublinhados referem-se, respectivamente, a', 140,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
+(8, 'Os termos sublinhados referem-se, respectivamente, a', 141,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009'),
+(8, 'Os termos sublinhados referem-se, respectivamente, a', 142,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=15208009');
 
 --PUC-Campinas Medicina 2012--
 
@@ -1154,7 +1094,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 as preposições destacadas são requeridas por núcleos nominais.');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, 'Considerado o bloco 2, é correto afirmar:', 137,5, 2012, 3,'
+(8, 'Considerado o bloco 2, é correto afirmar:', 143,5, 2012, 3,'
 [1] Meu avô não gostava de falar do passado. O que
 não é de estranhar, ao menos em relação ao que
 interessa: o fato de ele ser judeu, de ter chegado ao
@@ -1173,10 +1113,11 @@ dinheiro ou alguma indicação sobre o que encontraria
 ventou ou não, se houve uma tempestade de
 madrugada [...].
 ', 'https://app.estuda.com/questoes/?id=80570'),
-(8, 'Considerado o bloco 2, é correto afirmar:', 137,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
-(8, 'Considerado o bloco 2, é correto afirmar:', 138,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
-(8, 'Considerado o bloco 2, é correto afirmar:', 139,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
-(8, 'Considerado o bloco 2, é correto afirmar:', 140,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570');
+(8, 'Considerado o bloco 2, é correto afirmar:', 144,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
+(8, 'Considerado o bloco 2, é correto afirmar:', 145,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
+(8, 'Considerado o bloco 2, é correto afirmar:', 146,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570'),
+(8, 'Considerado o bloco 2, é correto afirmar:', 147,5, 2012, 3,'', 'https://app.estuda.com/questoes/?id=80570');
+
 
 --ENEM 2° Dia 2009--
 
@@ -1191,7 +1132,7 @@ O conflito entre partir e permanecer emocionalmente ligado à avó cria a tensã
 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 141,2, 2009, 1,'
+(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 148,2, 2009, 1,'
 A partida 
 1 Acordei pela madrugada. A princípio com tranquilidade, e logo com obstinação, quis novamente dormir. Inútil, o sono esgotara-se. Com precaução, 
 4 acendi um fósforo: passava das três. Restava-me, portanto, menos de duas horas, pois o trem chegaria às cinco. Veio-me então o desejo de não passar mais  7 nem uma hora naquela casa. Partir, sem dizer nada, deixar quanto antes minhas cadeias de disciplina e de amor. 
@@ -1199,10 +1140,10 @@ A partida
 13 sentei-me um instante à beira da cama. Minha avó continuava dormindo. Deveria fugir ou falar com ela? Ora, algumas palavras... Que me custava acordá-la, 
 16 dizer-lhe adeus? 
 ', 'https://app.estuda.com/questoes/?id=39689'),
-(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 142,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
-(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 143,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
-(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 144,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
-(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 145,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689');
+(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 149,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
+(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 150,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
+(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 151,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689'),
+(8, 'No texto, o personagem narrador, na iminência da partida, descreve a sua hesitação em separar-se da avó. Esse sentimento contraditório fica claramente expresso no trecho:', 152,2, 2009, 1,'', 'https://app.estuda.com/questoes/?id=39689');
 
 --UNESP 2018/2--
 
@@ -1217,7 +1158,7 @@ As demais alternativas apresentam erros de concordância verbal.'),
 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 146,4, 2018, 2,
+(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 153,4, 2018, 2,
 
 '
 Leia o trecho do livro Em casa, de Bill Bryson, para responder à questão.
@@ -1228,35 +1169,27 @@ Leia o trecho do livro Em casa, de Bill Bryson, para responder à questão.
 ',
 
 'https://app.estuda.com/questoes/?id=303243'),
-(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 147,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
-(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 148,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
-(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 149,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
-(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 150,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243');
-
+(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 154,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
+(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 155,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
+(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 156,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243'),
+(8, '“O acetato de chumbo era adicionado às bebidas como adoçante” (1o parágrafo)', 157,4, 2018, 2,'', 'https://app.estuda.com/questoes/?id=303243');
 
 --ENEM 1° Dia (Amarela) 2018--
 
 insert into alternativas(enunciado, validacao, comentario) values 
 ('a) a alternância das pessoas do discurso que determinam o foco narrativo.', 'N', ''),
-('b) utilização de formas verbais que marcam tempos narrativos variados.', 'S','b é correta porque os tempos verbais estruturam a progressão dos fatos narrados. O texto alterna ações concluídas e descrições contínuas, produzindo movimento temporal na narrativa.
-O ENEM cobra aqui mecanismos linguísticos responsáveis pela organização textual.'),
+('b) utilização de formas verbais que marcam tempos narrativos variados.', 'S','b é correta porque os tempos verbais estruturam a progressão dos fatos narrados. O texto alterna ações concluídas e descrições contínuas, produzindo movimento temporal na narrativa.O ENEM cobra aqui mecanismos linguísticos responsáveis pela organização textual.'),
 ('c) indeterminação dos sujeitos de ações que caracterizam os eventos narrados.', 'N',''),
 ('d) justaposição de frases que relacionam semanticamente os acontecimentos narrados.', 'N', ''),
 ('e) recorrência de expressões adverbiais que organizam temporalmente a narrativa.', 'N', '');
 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 151,2, 2018, 2,
-'
-Certa vez minha mãe surrou-me com uma corda nodosa que me pintou as costas de manchas sangrentas. Moído, virando a cabeça com dificuldade, eu distinguia nas costelas grandes lanhos vermelhos. Deitaram-me, enrolaram-me em panos molhados com água de sal – e houve uma discussão na família. Minha avó, que nos visitava, condenou o procedimento da filha e esta afligiu-se. Irritada, ferira-me à toa, sem querer. Não guardei ódio a minha mãe: o culpado era o nó. ','https://app.estuda.com/questoes/?id=463070'),
-(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 152,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
-(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 153,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
-(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 154,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
-(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 155,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070');
-
-
-
-select * from alternativas
+(8, 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 158,2, 2018, 2,'Certa vez minha mãe surrou-me com uma corda nodosa que me pintou as costas de manchas sangrentas. Moído, virando a cabeça com dificuldade, eu distinguia nas costelas grandes lanhos vermelhos. Deitaram-me, enrolaram-me em panos molhados com água de sal – e houve uma discussão na família. Minha avó, que nos visitava, condenou o procedimento da filha e esta afligiu-se. Irritada, ferira-me à toa, sem querer. Não guardei ódio a minha mãe: o culpado era o nó. ','https://app.estuda.com/questoes/?id=463070'),
+(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 159,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 160,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 161,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 162,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070');
 
 ---------------Amanda—------------------
 ---------AMANDA-----------
@@ -1345,9 +1278,6 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('D)Transpondo o mundo digital armazena tudo para a voz passiva, a forma verbal encontrada é “vai ser armazenado”.', 'N', ''),
 ('E)A expressão O mesmo refere-se a É bom lembrar.', 'N', '');
 
-
-
-
 --inserts questoes--
 
 --1 fuvest 1018 --
@@ -1357,7 +1287,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 
 ---------PUC-Campinas Demais Cursos 2022(medio)--------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 156, 5, 2022, 2, 
+(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 163, 5, 2022, 2, 
 'Para responder a questão, baseie-se no texto abaixo.
  
     Os anos seguintes à proclamação da Independência, em 7 de setembro de 1822, foram marcados por agitações políticas e intensas negociações sobre a criação da nação brasileira e a definição de um perfil de Estado nacional. Era preciso investir na formação de uma elite intelectual capaz de gerir a pátria recém-emancipada, instituindo-lhe uma identidade própria, em oposição à portuguesa. Mais do que novas leis, o país precisava de uma consciência jurídica, que deveria emanar de cursos estabelecidos em território nacional. Foram esses, entre outros, os argumentos que deram o tom das discussões políticas que culminaram nas duas primeiras faculdades de direito do Brasil, em agosto de 1827, em São Paulo e Recife. “A criação de escolas de direito nas regiões Sul e Norte, como se dizia à época, pretendia integrar as diferentes regiões do país, fortalecendo a unidade territorial”, explica a advogada e historiadora Ana Paula Araújo de Holanda, da Universidade de Fortaleza, Ceará.
@@ -1367,28 +1297,28 @@ A criação de escolas de direito nas regiões Sul e Norte [...] pretendia integ
         
 ', 
 'https://app.estuda.com/questoes/?id=7216378'),
-(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 157, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
-(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 158, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
-(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 159, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
-(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 160, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378');
+(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 164, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
+(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 165, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
+(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 166, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378'),
+(9, 'A ideia explicitada na frase acima está contemplada de forma gramaticalmente correta em:', 167, 5, 2022, 2, '', 'https://app.estuda.com/questoes/?id=7216378');
 
 
 ----------ENEM 1ª Aplicação - 1° Dia (Amarela) 2017(medio)----------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 161, 2, 2017, 2,
+(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 168, 2, 2017, 2,
 '  Essas moças tinham o vezo de afirmar o contrário do que desejavam. Notei a singularidade quando principiaram a elogiar o meu paletó cor de macaco. Examinavam-no sérias, achavam o pano e os aviamentos de qualidade superior, o feitio admirável. Envaideci-me: nunca havia reparado em tais vantagens. Mas os gabos se prolongaram, trouxeram-me desconfiança. Percebi afinal que elas zombavam e não me susceptibilizei. Longe disso: achei curiosa aquela maneira de falar pelo avesso, diferente das grosserias a que me habituara. Em geral me diziam com franqueza que a roupa não me assentava no corpo, sobrava nos sovacos.
         
 ',
 'https://app.estuda.com/questoes/?id=163729'),
-(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 162, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
-(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 163, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
-(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 164, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
-(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 165, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729');
+(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 169, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
+(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 170, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
+(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 171, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729'),
+(9, 'Por meio de recursos linguísticos, os textos mobilizam estratégias para introduzir e retomar ideias, promovendo a progressão do tema. No fragmento transcrito, um novo aspecto do tema é introduzido pela expressão ', 172, 2, 2017, 2, '', 'https://app.estuda.com/questoes/?id=163729');
 
 
 ----------UNESP 2017/2(medio)-----------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 166, 5, 2017, 2,
+(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 173, 5, 2017, 2,
 'Seu Afredo (ele sempre subtraía o “l” do nome, ao se apresentar com uma ligeira curvatura: “Afredo Paiva, um seu criado...”) tornou-se inesquecível à minha infância porque tratava-se muito mais de um linguista que de um encerador. Como encerador, não ia muito lá das pernas. Lembro-me que, sempre depois de seu trabalho, minha mãe ficava passeando pela sala com uma flanelinha debaixo de cada pé, para melhorar o lustro. Mas, como linguista, cultor do vernáculo1 e aplicador de sutilezas gramaticais, seu Afredo estava sozinho.
 Tratava-se de um mulato quarentão, ultrarrespeitador, mas em quem a preocupação linguística perturbava às vezes a colocação pronominal. Um dia, numa fila de ônibus, minha mãe ficou ligeiramente ressabiada2 quando seu Afredo, casualmente de passagem, parou junto a ela e perguntou-lhe à queima-roupa, na segunda do singular:
 – Onde vais assim tão elegante?
@@ -1409,29 +1339,29 @@ E acrescentou:
 
 ',
 'https://app.estuda.com/questoes/?id=139408'),
-(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 167, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
-(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 168, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
-(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 169, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
-(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 170, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408');
+(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 174, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
+(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 175, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
+(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 176, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408'),
+(9, 'Observa-se no texto um desvio quanto às normas gramaticais referentes à colocação pronominal em:', 177, 5, 2017, 2, '', 'https://app.estuda.com/questoes/?id=139408');
 
 
 ---------FUVEST (USP) 2015 (medio)--------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 171, 3, 2015, 2,
+(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 178, 3, 2015, 2,
 ' O OPERÁRIO NO MAR 
 Na rua passa um operário. Como vai firme! Não tem blusa. No conto, no drama, no discurso político, a dor do operário está na sua blusa azul, de pano grosso, nas mãos grossas, nos pés enormes, nos desconfortos enormes. Esse é um homem comum, apenas mais escuro que os outros, e com uma significação estranha no corpo, que carrega desígnios e segredos. Para onde vai ele, pisando assim tão firme? Não sei. A fábrica ficou lá atrás. Adiante é só o campo, com algumas árvores, o grande anúncio de gasolina americana e os fios, os fios, os fios. O operário não lhe sobra tempo de perceber que eles levam e trazem mensagens, que contam da Rússia, do Araguaia, dos Estados Unidos. Não ouve, na Câmara dos Deputados, o líder oposicionista vociferando. Caminha no campo e apenas repara que ali corre água, que mais adiante faz calor. Para onde vai o operário? Teria vergonha de chamá-lo meu irmão. Ele sabe que não é, nunca foi meu irmão, que não nos entenderemos nunca. E me despreza... Ou talvez seja eu próprio que me despreze a seus olhos. Tenho vergonha e vontade de encará-lo: uma fascinação quase me obriga a pular a janela, a cair em frente dele, sustar-lhe a marcha, pelo menos implorar-lhe que suste a marcha. Agora está caminhando no mar. Eu pensava que isso fosse privilégio de alguns santos e de navios. Mas não há nenhuma santidade no operário, e não vejo rodas nem hélices no seu corpo, aparentemente banal. Sinto que o mar se acovardou e deixou-o passar. Onde estão nossos exércitos que não impediram o milagre? Mas agora vejo que o operário está cansado e que se molhou, não muito, mas se molhou, e peixes escorrem de suas mãos. VejoͲo que se volta e me dirige um sorriso úmido. A palidez e confusão do seu rosto são a própria tarde que se decompõe. Daqui a um minuto será noite e estaremos irremediavelmente separados pelas circunstâncias atmosféricas, eu em terra firme, ele no meio do mar. Único e precário agente de ligação entre nós, seu sorriso cada vez mais frio atravessa as grandes massas líquidas, choca-se contra as formações salinas, as fortalezas da costa, as medusas, atravessa tudo e vem beijar-me o rosto, trazer-me uma esperança de compreensão. Sim, quem sabe se um dia o compreenderei?
 ',
 'https://app.estuda.com/questoes/?id=100754'),
-(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 172, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
-(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 173, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
-(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 174, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
-(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 175, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754');
+(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 179, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
+(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 180, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
+(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 181, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754'),
+(9, 'Dentre estas propostas de substituição para diferentes trechos do texto, a única que NÃO está correta do ponto de vista da norma-padrão é:', 182, 3, 2015, 2, '', 'https://app.estuda.com/questoes/?id=100754');
 
 
 
 ---------FUVEST (USP) 2013(facil)----------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(9, 'A correção gramatical está preservada apenas no que foi proposto em', 176, 3, 2013, 1,
+(9, 'A correção gramatical está preservada apenas no que foi proposto em', 183, 3, 2013, 1,
 'Vivendo e...
  
   Eu sabia fazer pipa e hoje não sei mais. Duvido que
@@ -1474,10 +1404,10 @@ depois sair correndo? Eu já.
 ',
 
 'https://app.estuda.com/questoes/?id=44251'),
-(9, 'A correção gramatical está preservada apenas no que foi proposto em', 177, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
-(9, 'A correção gramatical está preservada apenas no que foi proposto em', 178, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
-(9, 'A correção gramatical está preservada apenas no que foi proposto em', 179, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
-(9, 'A correção gramatical está preservada apenas no que foi proposto em', 180, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251');
+(9, 'A correção gramatical está preservada apenas no que foi proposto em', 184, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
+(9, 'A correção gramatical está preservada apenas no que foi proposto em', 185, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
+(9, 'A correção gramatical está preservada apenas no que foi proposto em', 186, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251'),
+(9, 'A correção gramatical está preservada apenas no que foi proposto em', 187, 3, 2013, 1, '', 'https://app.estuda.com/questoes/?id=44251');
 
 
 
@@ -1486,34 +1416,34 @@ depois sair correndo? Eu já.
 
 --------ENEM 2° Dia (Amarela) 2013 (difícil)---------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 181, 2, 2013, 3,
+(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 188, 2, 2013, 3,
 ' Jogar limpo 
       Argumentar não é ganhar uma discussão a qualquer preço. Convencer alguém de algo é, antes de tudo, uma alternativa à prática de ganhar uma questão no grito ou na violência física — ou não física. Não física, dois pontos. Um político que mente descaradamente pode cativar eleitores. Uma publicidade que joga baixo pode constranger multidões a consumir um produto danoso ao ambiente. Há manipulações psicológicas não só na religião. E é comum pessoas agirem emocionalmente, porque vítimas de ardilosa — e cangoteira — sedução. Embora a eficácia a todo preço não seja argumentar, tampouco se trata de admitir só verdades científicas — formar opinião apenas depois de ver a demonstração e as evidências, como a ciência faz. Argumentar é matéria da vida cotidiana, uma forma de retórica, mas é um raciocínio que tenta convencer sem se tornar mero cálculo manipulativo, e pode ser rigoroso sem ser científico.
 
 ',
 'https://app.estuda.com/questoes/?id=75971'),
-(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 182, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
-(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 183, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
-(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 184, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
-(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 185, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971');
+(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 189, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
+(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 190, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
+(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 191, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971'),
+(10, 'Nesse contexto, a escolha por se representar por extenso o sinal de pontuação que deveria ser utilizado', 192, 2, 2013, 3, '', 'https://app.estuda.com/questoes/?id=75971');
 
 
 ---------FUVEST (USP) 2020 ----------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 186, 3, 2020, 2,
+(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 193, 3, 2020, 2,
 'O Twitter é uma das redes sociais mais importantes no Brasil e no mundo. (...) Um estudo identificou que as fake news são 70% mais propensas a serem retweetadas do que fatos verdadeiros. (...) Outra conclusão importante do trabalho diz respeito aos famosos bots: ao contrário do que muitos pensam, esses robôs não são os grandes responsáveis por disseminar notícias falsas. Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas. 
 
 ',
 'https://app.estuda.com/questoes/?id=1373433'),
-(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 187, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
-(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 188, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
-(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 189, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
-(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 190, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433');
+(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 194, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
+(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 195, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
+(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 196, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433'),
+(10, 'No período “Nem mesmo comparando com outros robozinhos: tanto os que espalham informações mentirosas quanto aqueles que divulgam dados verdadeiros alcançaram o mesmo número de pessoas.”, os dois‐pontos são utilizados para introduzir uma', 197, 3, 2020, 2, '', 'https://app.estuda.com/questoes/?id=1373433');
 
 
 ---------PUC-Campinas 2019 ( medio)----------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values 
-(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 191, 5, 2019, 2,
+(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 198, 5, 2019, 2,
 'Relativismos e divisões
     Costuma ser irritante a expressão “ah, isso é relativo”, especialmente quando aplicada sobre uma verdade que julgamos absoluta. Mas o relativismo vive, exatamente, da desconfiança quanto a qualquer absoluto. O relativista suspende julgamentos definitivos, como Sócrates já fazia nos diálogos com seus pares, na Grécia antiga.
     O certo é que os praticantes do relativismo não têm vida fácil. O que foi mais importante no caminho da civilização: o domínio do fogo ou a invenção da roda? Do ângulo da cozinheira ou de um motorista, a resposta não parece difícil, mas um relativista não apenas hesitará na resposta como duvidará do mérito da pergunta. E se tivéssemos que escolher entre o princípio das alavancas ou o da propulsão nuclear? E se formos até à Bíblia, para perguntar: quem pecou mais, Adão ou Eva? O relativista responderá: mas o que é pecado? Numa rebelião popular contra uma ditadura chovem pedras e paus no ar, todo mundo está em risco – e o dono da vidraçaria, apolítico, sorri. Numa eleição é frequente que o relativista se abstenha. Ah, a política, que prato cheio para os relativistas: quem tinha razão na guerra da Criméia? Por que caiu Napoleão? Personalidades conduzem as massas ou estas fundam as lideranças? No Brasil do século passado: a queda do primeiro governo Vargas foi o fim de uma ditadura ou novo golpe? Os historiadores, por vezes, têm que enfrentar o duro dilema da escolha, esta que é o inferno dos relativistas.
@@ -1526,16 +1456,16 @@ insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, releva
 
 ',
 'https://app.estuda.com/questoes/?id=6475090'),
-(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 192, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
-(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 193, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
-(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 194, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
-(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 195, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090');
+(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 199, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
+(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 200, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
+(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 201, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090'),
+(10, 'Sobre o que se tem acima, é consistente o seguinte comentário:', 202, 5, 2019, 2, '', 'https://app.estuda.com/questoes/?id=6475090');
 
 
 
 ----------PUC-Campinas 2017(dificil)---------
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 196, 5, 2017, 3,
+(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 203, 5, 2017, 3,
 'Cronista sem assunto
  
     Difícil é ser cronista regular de algum periódico.
@@ -1642,20 +1572,10 @@ encontrar algum por onde possa transitar acompanhado
 de muitos e, de preferência, bons leitores.
 ',
 'https://app.estuda.com/questoes/?id=6481786'),
-(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 197, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
-(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 198, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
-(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 199, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
-(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 200, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786');
-
-
-
-select * from questoes;
-select * from temas;
-select * from topicos;
-select * from relevancia;
-select * from alternativas;
-select * from vestibulares;
-select * from cliente;
+(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 204, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
+(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 205, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
+(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 206, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786'),
+(10, 'Sobre o que se tem no trecho acima, afirma-se com correção:', 207, 5, 2017, 3, '', 'https://app.estuda.com/questoes/?id=6481786')
 
 
 create view por_vestibular as 
@@ -1678,15 +1598,25 @@ inner join vestibulares as v
 on q.vestibulares = v.id_v
 inner join relevancia as r
 on q.relevancia = r.id_r
-order by q.id_q,q.enunciado, a.enunciado
+order by q.id_q,q.enunciado, a.enunciado;
 
 select * from por_vestibular;
+
+select * from questoes;
+select * from temas;
+select * from topicos;
+select * from relevancia;
+select * from alternativas;
+select * from vestibulares;
+select * from cliente;
+
 
 select * from por_vestibular where nome_do_vestibular = 'Enem' and (nome_topico = 'Barroco' or nome_topico = 'Arcadismo' or nome_topico = 'Literatura contemporânea') and relevancia_da_questao = 'Médio' order by id_q ;
 
 --Demonstração de rota --
 -- http://localhost:3000/busca/porvest/:nomev?topico=@topicoid
 
+select * from por_vestibular where enunciado_da_questao= 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela'
 
 select * from cliente;
 
@@ -1694,3 +1624,5 @@ SELECT email, senha from cliente;
 
 insert into cliente(email, senha) values ('victor@gmail.com', '134103201');
 insert into cliente(email, senha) values ('admin@gmail.com', 'admin123');
+
+
