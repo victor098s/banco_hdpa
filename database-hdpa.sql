@@ -107,7 +107,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) à menção a enfermidades que indicam falta de cuidado pessoal.', 'N', ''),
 ('b) à referência a profissões já extintas que caracterizam a vida no campo.', 'N', ''),
 ('c) aos nomes de personagens que acentuam aspectos de sua personalidade.', 'N', ''),
-('d) ao emprego de ditados populares que resgatam memórias e saberes coletivos.', 'S', 'd é correta porque o texto utiliza expressões populares e ditados regionais, elementos importantes para a preservação da cultura oral brasileira e da memória coletiva.'),
+('d) ao emprego de ditados populares que resgatam memórias e saberes coletivos.', 'S', 'D porque Guimarães Rosa é conhecido por transformar a oralidade sertaneja em literatura de altíssimo nível. O vestibular queria avaliar se o aluno percebe que a riqueza cultural do texto está na linguagem popular e não apenas na história narrada. As outras alternativas desviam o foco principal do texto. '),
 ('e) às descrições de costumes regionais que desmistificam crenças e superstições.', 'N', '');
 
 INSERT INTO questoes
@@ -188,7 +188,7 @@ Seu Marra já concordou:
 -- PUC Campinas 2019
 
 insert into alternativas(enunciado, validacao, comentario) values
-('a) o peso da realidade climática de ampla região nordestina combina-se com a exploração econômica para determinarem o presente sofrido e o futuro incerto dos retirantes.', 'S', 'a é correta porque tanto em Morte e Vida Severina quanto em Vidas Secas a seca e a exploração social determinam a dura realidade vivida pelos retirantes nordestinos.'),
+('a) o peso da realidade climática de ampla região nordestina combina-se com a exploração econômica para determinarem o presente sofrido e o futuro incerto dos retirantes.', 'S', 'A letra a é correta porque resume perfeitamente o núcleo temático das duas obras: a seca nordestina associada à exclusão social. O vestibular busca avaliar a comparação entre textos literários diferentes, mas que compartilham uma mesma crítica social. As demais alternativas exageram aspectos psicológicos ou ignoram a dimensão social presente nas obras.'),
 ('b) a narrativa central é conduzida de modo a estimular no leitor a sensação de transitoriedade de um drama familiar que poderá e deverá alcançar alguma solução.', 'N', ''),
 ('c) a usura patronal é analisada detalhadamente, de modo a ressaltar o processo econômico de que se servem os proprietários de terra para nela manter submissos seus assalariados.', 'N', ''),
 ('d) a retirada é analisada não a partir de sua significação social, mas na perspectiva íntima de cada uma das personagens envolvidas em seus dramas domésticos.', 'N', ''),
@@ -238,7 +238,7 @@ capangas pulavam de cada beirada, e eram só pernas e braços.
 insert into alternativas(enunciado, validacao, comentario) values
 ('a) a falta de acuidade visual não lhe permite distinguir as épocas.', 'N', ''),
 ('b) o desamor ao pai o faz romper com a infância cedo demais.', 'N', ''),
-('c) o aprendizado da morte embaralha os planos da memória.', 'S', 'c é correta porque o sofrimento de Miguilim diante da morte altera sua percepção do tempo e mistura lembranças antigas e recentes.'),
+('c) o aprendizado da morte embaralha os planos da memória.', 'S', 'c é correta porque o texto mostra claramente como a dor altera a percepção temporal do personagem. O sofrimento faz Miguilim sentir que passado e presente se embaralham. A Fuvest costuma cobrar leitura psicológica profunda dos textos, especialmente em Guimarães Rosa, exigindo interpretação subjetiva e simbólica.'),
 ('d) a sensação de vazio o leva a se sentir seguro no presente.', 'N', ''),
 ('e) os dias vividos no Mutum mostram-se cada vez mais curtos.', 'N', '');
 
@@ -260,7 +260,7 @@ Todos os dias que depois vieram, eram tempo de doer. Miguilim tinha sido arranca
 -- UNESP 2023
 
 insert into alternativas(enunciado, validacao, comentario) values
-('a) Guimarães Rosa.', 'S', 'a é correta porque a linguagem de Mia Couto apresenta forte experimentalismo linguístico, neologismos e oralidade, características também marcantes na obra de Guimarães Rosa.'),
+('a) Guimarães Rosa.', 'S', 'a é correta porque tanto Mia Couto quanto Guimarães Rosa reinventam a língua portuguesa, criando palavras e explorando a musicalidade da fala popular. A questão exige reconhecer características de estilo literário, algo muito comum na UNESP. Os outros autores possuem estilos bastante diferentes, mais realistas ou naturalistas.'),
 ('b) Graciliano Ramos.', 'N', ''),
 ('c) Machado de Assis.', 'N', ''),
 ('d) Euclides da Cunha.', 'N', ''),
@@ -308,7 +308,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('a) aceita pela protagonista, mas sua trajetória lhe ensina que o corpo feminino é, no fim das contas, perdição.', 'N', ''),
 ('b) abandonada pela personagem principal, uma vez que seu marido não se encanta com seus novos ardis.', 'N', ''),
 ('c) frustrada, pois Rami, ao conhecer suas rivais, percebe que não possui todos os atributos desejáveis.', 'N', ''),
-('d) confrontada com a experiência pessoal de Rami e de suas rivais, transformando-as de modo significativo.', 'S', 'd é correta porque as experiências vividas pelas personagens modificam profundamente suas visões sobre o corpo, o casamento e a condição feminina.');
+('d) confrontada com a experiência pessoal de Rami e de suas rivais, transformando-as de modo significativo.', 'S', 'd é correta porque a obra mostra um processo de transformação feminina e de questionamento das estruturas patriarcais. A protagonista amadurece ao compreender a realidade das outras mulheres. A Unicamp costuma cobrar interpretação crítica e social dos textos, especialmente questões ligadas à identidade, gênero e cultura.');
 
 
  
@@ -331,7 +331,7 @@ Tudo na vida é mortal, tudo se apaga. Se a tua chama se apaga é em ti que est�
 insert into alternativas(enunciado, validacao, comentario) values
 ('a) desumano do mundo.', 'N', ''),
 ('b) insondável da vida.', 'N', ''),
-('c) irreversível do tempo.', 'S', 'c é correta porque o poema enfatiza constantemente a passagem irreversível do tempo. Expressões como “Mais tarde será tarde” e a referência a Kronos reforçam a impossibilidade de retorno ao passado.'),
+('c) irreversível do tempo.', 'S', 'c é correta porque o poema enfatiza constantemente a passagem irreversível do tempo. Expressões como “Mais tarde será tarde” e a referência a Kronos reforçam a impossibilidade de retorno ao passado. A poesia contemporânea de Sophia trabalha frequentemente com reflexões existenciais e temporais em tom filosófico.'),
 ('d) enigmático do mundo.', 'N', ''),
 ('e) imprevisível do tempo.', 'N', '');
 
@@ -374,7 +374,7 @@ insert into alternativas(enunciado, validacao, comentario) values
 ('b) um resultado natural da luta dos povos do continente contra a dominação estrangeira.', 'N', ''),
 ('c) uma região historicamente afetada por graves problemas demográficos e sanitários.', 'N', ''),
 ('d) um continente definido a partir de critérios políticos e geográficos determinantes.', 'N', ''),
-('e) um mosaico composto por relações econômicas, políticas e culturais instáveis.', 'S', 'e é correta porque Mia Couto destaca a diversidade cultural, política e histórica do continente africano.');
+('e) um mosaico composto por relações econômicas, políticas e culturais instáveis.', 'S', 'e é correta porque o autor combate visões simplificadoras e estereotipadas sobre a África. Ao questionar “de qual África estamos falando?”, Mia Couto destaca a diversidade cultural, política e histórica do continente. A Fuvest cobra aqui interpretação crítica de identidade cultural e pós-colonialismo.');
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font) values
 (2, 'Ao relatar e comentar o episódio, o escritor moçambicano Mia Couto apresenta a África como', 30, 3, 2025, 3, 
@@ -1185,11 +1185,50 @@ insert into alternativas(enunciado, validacao, comentario) values
 
 
 insert into questoes(topicos, enunciado, alternativas, vestibulares, ano, relevancia,texto, link_font) values 
-(8, 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 158,2, 2018, 2,'Certa vez minha mãe surrou-me com uma corda nodosa que me pintou as costas de manchas sangrentas. Moído, virando a cabeça com dificuldade, eu distinguia nas costelas grandes lanhos vermelhos. Deitaram-me, enrolaram-me em panos molhados com água de sal – e houve uma discussão na família. Minha avó, que nos visitava, condenou o procedimento da filha e esta afligiu-se. Irritada, ferira-me à toa, sem querer. Não guardei ódio a minha mãe: o culpado era o nó. ','https://app.estuda.com/questoes/?id=463070'),
-(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 159,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+(8, 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 158,2, 2018, 2,
+'
+Certa vez minha mãe surrou-me com uma corda nodosa que me pintou as costas de manchas sangrentas.
+Moído, virando a cabeça com dificuldade, eu distinguia nas costelas grandes lanhos vermelhos.
+Deitaram-me, enrolaram-me em panos molhados com água de sal – e houve uma discussão na família.
+Minha avó, que nos visitava, condenou o procedimento da filha e esta afligiu-se. Irritada, ferira-me à toa, sem querer.
+Não guardei ódio a minha mãe: o culpado era o nó. ','https://app.estuda.com/questoes/?id=463070'),
+
+(8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela',159,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+
 (8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 160,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+
 (8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 161,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070'),
+
 (8, ' Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 162,2, 2018, 2,'', 'https://app.estuda.com/questoes/?id=463070');
+
+
+WITH ins_alt AS (
+    INSERT INTO alternativas(enunciado, validacao, comentario) VALUES
+    ('a) a alternância das pessoas do discurso que determinam o foco narrativo.', 'N', ''),
+    ('b) utilização de formas verbais que marcam tempos narrativos variados.', 'S','b é correta porque os tempos verbais estruturam a progressão dos fatos narrados. O texto alterna ações concluídas e descrições contínuas, produzindo movimento temporal na narrativa.O ENEM cobra aqui mecanismos linguísticos responsáveis pela organização textual.'),
+    ('c) indeterminação dos sujeitos de ações que caracterizam os eventos narrados.', 'N',''),
+    ('d) justaposição de frases que relacionam semanticamente os acontecimentos narrados.', 'N', ''),
+    ('e) recorrência de expressões adverbiais que organizam temporalmente a narrativa.', 'N', '')
+    RETURNING id_alternativa
+),
+alt_ordenadas AS (
+    -- Damos um número de 1 a 5 para cada alternativa gerada para sabermos qual é qual
+    SELECT id_alternativa, ROW_NUMBER() OVER (ORDER BY id_alternativa) as linha FROM ins_alt
+)
+INSERT INTO questoes (topicos, enunciado, alternativas, vestibulares, ano, relevancia, texto, link_font)
+SELECT 
+    8, 
+    'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela', 
+    id_alternativa, -- Usa o ID real gerado automaticamente!
+    2, 
+    2018, 
+    2,
+    CASE 
+        WHEN linha = 1 THEN 'Certa vez minha mãe surrou-me com uma corda nodosa que me pintou as costas de manchas sangrentas. Moído, virando a cabeça com dificuldade, eu distinguia nas costelas grandes lanhos vermelhos. Deitaram-me, enrolaram-me em panos molhados com água de sal – e houve uma discussão na família. Minha avó, que nos visitava, condenou o procedimento da filha e esta afligiu-se. Irritada, ferira-me à toa, sem querer. Não guardei ódio a minha mãe: o culpado era o nó.'
+        ELSE '' 
+    END, -- O texto longo só entra na primeira alternativa, as outras ficam vazias ('')
+    'https://app.estuda.com/questoes/?id=463070'
+FROM alt_ordenadas;
 
 ---------------Amanda—------------------
 ---------AMANDA-----------
@@ -1615,8 +1654,7 @@ select * from por_vestibular where nome_do_vestibular = 'Enem' and (nome_topico 
 
 --Demonstração de rota --
 -- http://localhost:3000/busca/porvest/:nomev?topico=@topicoid
-
-select * from por_vestibular where enunciado_da_questao= 'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela'
+select * from por_vestibular where enunciado_da_questao=  'Num texto narrativo, a sequência dos fatos contribui para a progressão temática. No fragmento, esse processo é indicado pela'
 
 select * from cliente;
 
